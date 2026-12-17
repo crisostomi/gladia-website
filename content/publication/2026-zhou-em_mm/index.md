@@ -11,10 +11,10 @@ authors:
 tags: []
 categories: []
 date: '2026-09-21'
-lastmod: 2026-10-02T00:00:00
+lastmod: 2026-12-17T00:00:00
 featured: false
 draft: false
-publication_short: "NeurIPS 2026 Workshop NNA (Spotlight)"
+publication_short: "Workshop UniReps 2026 (Oral)"
 
 image:
   caption: ''
@@ -31,5 +31,5 @@ links:
 - name: PDF
   url : https://arxiv.org/pdf/2609.24504
 
-publication: '*NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality*'
+publication: '*UniReps 2026: Workshop on Unifying Representations in Neural Models*'
 ---
